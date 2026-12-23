@@ -1,3 +1,9 @@
+# 0.2.7
+
+- Confirm D2-01 relay and plug states from radio reports. Query missing feedback and retry up to twice.
+- Keep the last known state on failure. New commands supersede retries on the same channel.
+- Avoid restarting configured timers. Existing pairing and settings are preserved.
+
 # 0.2.6
 
 - Add Avidsen 101012 local set point in °C, rounded to half-degree screen steps, retaining the raw value.
